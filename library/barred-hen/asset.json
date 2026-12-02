@@ -93,7 +93,7 @@
     10,
     6
   ],
-  "method": "Native painted poses with individually registered anatomical landmarks and timed follow-through",
+  "method": "Native-grid poses with individually registered anatomical landmarks and timed follow-through",
   "shadow": "library/barred-hen/shadow.png",
   "sourceModel": "library/barred-hen/source/model.json",
   "motionProfile": {

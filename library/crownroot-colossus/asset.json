@@ -93,7 +93,7 @@
     36,
     6
   ],
-  "method": "Native painted poses with individually registered anatomical landmarks and timed follow-through",
+  "method": "Native-grid poses with individually registered anatomical landmarks and timed follow-through",
   "shadow": "library/crownroot-colossus/shadow.png",
   "sourceModel": "library/crownroot-colossus/source/model.json",
   "motionProfile": {

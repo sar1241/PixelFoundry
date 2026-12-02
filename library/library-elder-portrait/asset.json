@@ -33,7 +33,7 @@
     "determined": "library/library-elder-portrait/determined.png",
     "embarrassed": "library/library-elder-portrait/embarrassed.png"
   },
-  "method": "Four independently painted matching bust expressions, registered to a shared native pixel palette",
+  "method": "Four separate bust expressions, registered to a shared native pixel palette",
   "sourceModel": "library/library-elder-portrait/source/model.json",
   "codeLicense": "MIT",
   "rightsHolder": "PixelFoundry contributors",

@@ -33,7 +33,7 @@
     "worried": "library/seed-merchant-portrait/worried.png",
     "startled": "library/seed-merchant-portrait/startled.png"
   },
-  "method": "Four independently painted matching bust expressions, registered to a shared native pixel palette",
+  "method": "Four separate bust expressions, registered to a shared native pixel palette",
   "sourceModel": "library/seed-merchant-portrait/source/model.json",
   "codeLicense": "MIT",
   "rightsHolder": "PixelFoundry contributors",

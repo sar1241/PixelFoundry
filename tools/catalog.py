@@ -44,7 +44,7 @@ def build():
                      master=f'source/masters/{style}/{kind}.png',method='ImageGen pixel-art master, cell reconstruction and native cleanup')
             else:
                 a.update(variants=[p+'/base.png']+[f'{p}/v{n}.png' for n in (1,2,3)],
-                    wornEdgeBits=['NW','NE','SW','SE'],method='Authored native pixel clusters, periodic ground and edge-matched variants')
+                    wornEdgeBits=['NW','NE','SW','SE'],method='Native pixel clusters, periodic ground and edge-matched variants')
             items.append(a)
     data=dict(**rights(),assets=items)
     path=ROOT/'metadata';path.mkdir(exist_ok=True)

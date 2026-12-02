@@ -93,7 +93,7 @@
     12,
     6
   ],
-  "method": "Native painted poses with individually registered anatomical landmarks and timed follow-through",
+  "method": "Native-grid poses with individually registered anatomical landmarks and timed follow-through",
   "shadow": "library/reed-frog/shadow.png",
   "sourceModel": "library/reed-frog/source/model.json",
   "motionProfile": {

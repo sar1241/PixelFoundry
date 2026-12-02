@@ -33,7 +33,7 @@ GRASS = {
    ['...hl...','..hll.l.','.lgllgl.','..ggss..'],
    ['.l..l.','..llgl','...gg.']],
 }
-# Broad, broken low-contrast ground planes, hand-cut together with small
+# Broad, broken low-contrast ground planes, combined with small
 # adjacent blade silhouettes. No per-pixel noise or repeated dot sprinkling.
 TURF_A = [
  '..........t........','........ttt..tt....','....tttttt..ttttt..',

@@ -33,7 +33,7 @@
     "angry": "library/estuary-captain-portrait/angry.png",
     "sorrowful": "library/estuary-captain-portrait/sorrowful.png"
   },
-  "method": "Four independently painted matching bust expressions, registered to a shared native pixel palette",
+  "method": "Four separate bust expressions, registered to a shared native pixel palette",
   "sourceModel": "library/estuary-captain-portrait/source/model.json",
   "codeLicense": "MIT",
   "rightsHolder": "PixelFoundry contributors",

@@ -33,7 +33,7 @@
     "determined": "library/mine-foreman-portrait/determined.png",
     "embarrassed": "library/mine-foreman-portrait/embarrassed.png"
   },
-  "method": "Four independently painted matching bust expressions, registered to a shared native pixel palette",
+  "method": "Four separate bust expressions, registered to a shared native pixel palette",
   "sourceModel": "library/mine-foreman-portrait/source/model.json",
   "codeLicense": "MIT",
   "rightsHolder": "PixelFoundry contributors",

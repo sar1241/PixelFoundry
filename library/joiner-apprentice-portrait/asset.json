@@ -33,7 +33,7 @@
     "angry": "library/joiner-apprentice-portrait/angry.png",
     "sorrowful": "library/joiner-apprentice-portrait/sorrowful.png"
   },
-  "method": "Four independently painted matching bust expressions, registered to a shared native pixel palette",
+  "method": "Four separate bust expressions, registered to a shared native pixel palette",
   "sourceModel": "library/joiner-apprentice-portrait/source/model.json",
   "codeLicense": "MIT",
   "rightsHolder": "PixelFoundry contributors",

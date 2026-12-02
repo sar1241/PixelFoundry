@@ -1264,7 +1264,7 @@
         "SW",
         "SE"
       ],
-      "method": "Authored native pixel clusters, periodic ground and edge-matched variants"
+      "method": "Native pixel clusters, periodic ground and edge-matched variants"
     },
     {
       "id": "PF-B-019",
@@ -2146,7 +2146,7 @@
         "SW",
         "SE"
       ],
-      "method": "Authored native pixel clusters, periodic ground and edge-matched variants"
+      "method": "Native pixel clusters, periodic ground and edge-matched variants"
     },
     {
       "id": "PF-C-019",
@@ -3050,7 +3050,7 @@
         "SW",
         "SE"
       ],
-      "method": "Authored native pixel clusters, periodic ground and edge-matched variants"
+      "method": "Native pixel clusters, periodic ground and edge-matched variants"
     }
   ]
 }

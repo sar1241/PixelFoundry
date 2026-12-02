@@ -5,7 +5,7 @@ import hashlib,json,math
 import numpy as np
 from PIL import Image
 ROOT=Path(__file__).resolve().parents[1]
-# A road is specified in world pixels as a series of hand placed centre lines.
+# Road centre lines are interpolated between control points in world pixels.
 # The landscape at each side of the road, horizon, waterline and buildings are authored per district.
 DISTRICTS={
 'residential':dict(size=(736,352),earth='forest-humus',road='ochre-track',path=[(0,263),(132,240),(255,236),(390,267),(536,246),(735,238)],radius=32,sky='valley-town',horizon=86,

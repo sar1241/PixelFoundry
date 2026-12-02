@@ -93,7 +93,7 @@
     28,
     6
   ],
-  "method": "Native painted poses with individually registered anatomical landmarks and timed follow-through",
+  "method": "Native-grid poses with individually registered anatomical landmarks and timed follow-through",
   "shadow": "library/basalt-golem/shadow.png",
   "sourceModel": "library/basalt-golem/source/model.json",
   "motionProfile": {

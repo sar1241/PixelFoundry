@@ -28,7 +28,7 @@ def compose(*imgs):
 
 def stitch_axis(chart,period):
     # Carve the least disruptive join through actual stone colors. No RGB
-    # interpolation: the output retains the original artist's palette.
+    # interpolation: the output retains the source image's palette.
     import numpy as np
     h,w,_=chart.shape
     overlap=w-period

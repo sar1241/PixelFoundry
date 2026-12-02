@@ -33,7 +33,7 @@
     "worried": "library/field-botanist-portrait/worried.png",
     "startled": "library/field-botanist-portrait/startled.png"
   },
-  "method": "Four independently painted matching bust expressions, registered to a shared native pixel palette",
+  "method": "Four separate bust expressions, registered to a shared native pixel palette",
   "sourceModel": "library/field-botanist-portrait/source/model.json",
   "codeLicense": "MIT",
   "rightsHolder": "PixelFoundry contributors",

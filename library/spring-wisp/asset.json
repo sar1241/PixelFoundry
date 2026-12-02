@@ -81,7 +81,7 @@
     16,
     6
   ],
-  "method": "Native painted poses with individually registered anatomical landmarks and timed follow-through",
+  "method": "Native-grid poses with individually registered anatomical landmarks and timed follow-through",
   "sourceModel": "library/spring-wisp/source/model.json",
   "motionProfile": {
     "facing": "e",

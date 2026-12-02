@@ -81,7 +81,7 @@
     18,
     6
   ],
-  "method": "Native painted poses with individually registered anatomical landmarks and timed follow-through",
+  "method": "Native-grid poses with individually registered anatomical landmarks and timed follow-through",
   "shadow": "library/cap-guardian/shadow.png",
   "sourceModel": "library/cap-guardian/source/model.json",
   "motionProfile": {

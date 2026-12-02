@@ -33,7 +33,7 @@
     "angry": "library/rural-postwoman-portrait/angry.png",
     "sorrowful": "library/rural-postwoman-portrait/sorrowful.png"
   },
-  "method": "Four independently painted matching bust expressions, registered to a shared native pixel palette",
+  "method": "Four separate bust expressions, registered to a shared native pixel palette",
   "sourceModel": "library/rural-postwoman-portrait/source/model.json",
   "codeLicense": "MIT",
   "rightsHolder": "PixelFoundry contributors",

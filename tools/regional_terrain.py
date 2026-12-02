@@ -1,6 +1,6 @@
 """Native, 32 px modular terrain for the Apricot Garden regional library.
 
-Indexed material ramps and hand-drawn stamps are applied at their exported pitch.
+Indexed material ramps and script-defined stamps are applied at their exported pitch.
 Run with Python 3 and Pillow from any directory.
 """
 from pathlib import Path

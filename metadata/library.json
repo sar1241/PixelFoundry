@@ -1297,7 +1297,7 @@
         "SW",
         "SE"
       ],
-      "method": "Authored native pixel clusters, periodic ground and edge-matched variants",
+      "method": "Native pixel clusters, periodic ground and edge-matched variants",
       "category": "terrain",
       "regions": [
         "farm",
@@ -1945,7 +1945,7 @@
         "worried": "library/abbey-scribe-portrait/worried.png",
         "startled": "library/abbey-scribe-portrait/startled.png"
       },
-      "method": "Four independently painted matching bust expressions, registered to a shared native pixel palette",
+      "method": "Four separate bust expressions, registered to a shared native pixel palette",
       "sourceModel": "library/abbey-scribe-portrait/source/model.json",
       "codeLicense": "MIT",
       "rightsHolder": "PixelFoundry contributors",
@@ -3085,7 +3085,7 @@
         "determined": "library/alpine-guide-portrait/determined.png",
         "embarrassed": "library/alpine-guide-portrait/embarrassed.png"
       },
-      "method": "Four independently painted matching bust expressions, registered to a shared native pixel palette",
+      "method": "Four separate bust expressions, registered to a shared native pixel palette",
       "sourceModel": "library/alpine-guide-portrait/source/model.json",
       "codeLicense": "MIT",
       "rightsHolder": "PixelFoundry contributors",
@@ -3422,7 +3422,7 @@
         14,
         6
       ],
-      "method": "Native painted poses with individually registered anatomical landmarks and timed follow-through",
+      "method": "Native-grid poses with individually registered anatomical landmarks and timed follow-through",
       "shadow": "library/amber-slime/shadow.png",
       "sourceModel": "library/amber-slime/source/model.json",
       "motionProfile": {
@@ -4212,7 +4212,7 @@
         10,
         6
       ],
-      "method": "Native painted poses with individually registered anatomical landmarks and timed follow-through",
+      "method": "Native-grid poses with individually registered anatomical landmarks and timed follow-through",
       "shadow": "library/barred-hen/shadow.png",
       "sourceModel": "library/barred-hen/source/model.json",
       "motionProfile": {
@@ -4438,7 +4438,7 @@
         28,
         6
       ],
-      "method": "Native painted poses with individually registered anatomical landmarks and timed follow-through",
+      "method": "Native-grid poses with individually registered anatomical landmarks and timed follow-through",
       "shadow": "library/basalt-golem/shadow.png",
       "sourceModel": "library/basalt-golem/source/model.json",
       "motionProfile": {
@@ -5915,7 +5915,7 @@
         16,
         6
       ],
-      "method": "Native painted poses with individually registered anatomical landmarks and timed follow-through",
+      "method": "Native-grid poses with individually registered anatomical landmarks and timed follow-through",
       "shadow": "library/burrow-goblin/shadow.png",
       "sourceModel": "library/burrow-goblin/source/model.json",
       "motionProfile": {
@@ -6118,7 +6118,7 @@
         18,
         6
       ],
-      "method": "Native painted poses with individually registered anatomical landmarks and timed follow-through",
+      "method": "Native-grid poses with individually registered anatomical landmarks and timed follow-through",
       "shadow": "library/cap-guardian/shadow.png",
       "sourceModel": "library/cap-guardian/source/model.json",
       "motionProfile": {
@@ -9667,7 +9667,7 @@
         36,
         6
       ],
-      "method": "Native painted poses with individually registered anatomical landmarks and timed follow-through",
+      "method": "Native-grid poses with individually registered anatomical landmarks and timed follow-through",
       "shadow": "library/crownroot-colossus/shadow.png",
       "sourceModel": "library/crownroot-colossus/source/model.json",
       "motionProfile": {
@@ -11751,7 +11751,7 @@
         "angry": "library/estuary-captain-portrait/angry.png",
         "sorrowful": "library/estuary-captain-portrait/sorrowful.png"
       },
-      "method": "Four independently painted matching bust expressions, registered to a shared native pixel palette",
+      "method": "Four separate bust expressions, registered to a shared native pixel palette",
       "sourceModel": "library/estuary-captain-portrait/source/model.json",
       "codeLicense": "MIT",
       "rightsHolder": "PixelFoundry contributors",
@@ -12204,7 +12204,7 @@
         "worried": "library/field-botanist-portrait/worried.png",
         "startled": "library/field-botanist-portrait/startled.png"
       },
-      "method": "Four independently painted matching bust expressions, registered to a shared native pixel palette",
+      "method": "Four separate bust expressions, registered to a shared native pixel palette",
       "sourceModel": "library/field-botanist-portrait/source/model.json",
       "codeLicense": "MIT",
       "rightsHolder": "PixelFoundry contributors",
@@ -12345,7 +12345,7 @@
         14,
         6
       ],
-      "method": "Native painted poses with individually registered anatomical landmarks and timed follow-through",
+      "method": "Native-grid poses with individually registered anatomical landmarks and timed follow-through",
       "shadow": "library/field-hare/shadow.png",
       "sourceModel": "library/field-hare/source/model.json",
       "motionProfile": {
@@ -15706,7 +15706,7 @@
         "determined": "library/hearth-baker-portrait/determined.png",
         "embarrassed": "library/hearth-baker-portrait/embarrassed.png"
       },
-      "method": "Four independently painted matching bust expressions, registered to a shared native pixel palette",
+      "method": "Four separate bust expressions, registered to a shared native pixel palette",
       "sourceModel": "library/hearth-baker-portrait/source/model.json",
       "codeLicense": "MIT",
       "rightsHolder": "PixelFoundry contributors",
@@ -18402,7 +18402,7 @@
         "angry": "library/joiner-apprentice-portrait/angry.png",
         "sorrowful": "library/joiner-apprentice-portrait/sorrowful.png"
       },
-      "method": "Four independently painted matching bust expressions, registered to a shared native pixel palette",
+      "method": "Four separate bust expressions, registered to a shared native pixel palette",
       "sourceModel": "library/joiner-apprentice-portrait/source/model.json",
       "codeLicense": "MIT",
       "rightsHolder": "PixelFoundry contributors",
@@ -19604,7 +19604,7 @@
         "determined": "library/library-elder-portrait/determined.png",
         "embarrassed": "library/library-elder-portrait/embarrassed.png"
       },
-      "method": "Four independently painted matching bust expressions, registered to a shared native pixel palette",
+      "method": "Four separate bust expressions, registered to a shared native pixel palette",
       "sourceModel": "library/library-elder-portrait/source/model.json",
       "codeLicense": "MIT",
       "rightsHolder": "PixelFoundry contributors",
@@ -20235,7 +20235,7 @@
         "angry": "library/lightkeeper-portrait/angry.png",
         "sorrowful": "library/lightkeeper-portrait/sorrowful.png"
       },
-      "method": "Four independently painted matching bust expressions, registered to a shared native pixel palette",
+      "method": "Four separate bust expressions, registered to a shared native pixel palette",
       "sourceModel": "library/lightkeeper-portrait/source/model.json",
       "codeLicense": "MIT",
       "rightsHolder": "PixelFoundry contributors",
@@ -20875,7 +20875,7 @@
         16,
         6
       ],
-      "method": "Native painted poses with individually registered anatomical landmarks and timed follow-through",
+      "method": "Native-grid poses with individually registered anatomical landmarks and timed follow-through",
       "shadow": "library/longleg-spider/shadow.png",
       "sourceModel": "library/longleg-spider/source/model.json",
       "motionProfile": {
@@ -21514,7 +21514,7 @@
         "determined": "library/loom-apprentice-portrait/determined.png",
         "embarrassed": "library/loom-apprentice-portrait/embarrassed.png"
       },
-      "method": "Four independently painted matching bust expressions, registered to a shared native pixel palette",
+      "method": "Four separate bust expressions, registered to a shared native pixel palette",
       "sourceModel": "library/loom-apprentice-portrait/source/model.json",
       "codeLicense": "MIT",
       "rightsHolder": "PixelFoundry contributors",
@@ -23621,7 +23621,7 @@
         "determined": "library/mine-foreman-portrait/determined.png",
         "embarrassed": "library/mine-foreman-portrait/embarrassed.png"
       },
-      "method": "Four independently painted matching bust expressions, registered to a shared native pixel palette",
+      "method": "Four separate bust expressions, registered to a shared native pixel palette",
       "sourceModel": "library/mine-foreman-portrait/source/model.json",
       "codeLicense": "MIT",
       "rightsHolder": "PixelFoundry contributors",
@@ -25720,7 +25720,7 @@
         16,
         6
       ],
-      "method": "Native painted poses with individually registered anatomical landmarks and timed follow-through",
+      "method": "Native-grid poses with individually registered anatomical landmarks and timed follow-through",
       "shadow": "library/ossuary-sentinel/shadow.png",
       "sourceModel": "library/ossuary-sentinel/source/model.json",
       "motionProfile": {
@@ -28488,7 +28488,7 @@
         "angry": "library/ranch-keeper-portrait/angry.png",
         "sorrowful": "library/ranch-keeper-portrait/sorrowful.png"
       },
-      "method": "Four independently painted matching bust expressions, registered to a shared native pixel palette",
+      "method": "Four separate bust expressions, registered to a shared native pixel palette",
       "sourceModel": "library/ranch-keeper-portrait/source/model.json",
       "codeLicense": "MIT",
       "rightsHolder": "PixelFoundry contributors",
@@ -28830,7 +28830,7 @@
         12,
         6
       ],
-      "method": "Native painted poses with individually registered anatomical landmarks and timed follow-through",
+      "method": "Native-grid poses with individually registered anatomical landmarks and timed follow-through",
       "shadow": "library/red-squirrel/shadow.png",
       "sourceModel": "library/red-squirrel/source/model.json",
       "motionProfile": {
@@ -29026,7 +29026,7 @@
         12,
         6
       ],
-      "method": "Native painted poses with individually registered anatomical landmarks and timed follow-through",
+      "method": "Native-grid poses with individually registered anatomical landmarks and timed follow-through",
       "shadow": "library/reed-frog/shadow.png",
       "sourceModel": "library/reed-frog/source/model.json",
       "motionProfile": {
@@ -30600,7 +30600,7 @@
         "angry": "library/ruin-archaeologist-portrait/angry.png",
         "sorrowful": "library/ruin-archaeologist-portrait/sorrowful.png"
       },
-      "method": "Four independently painted matching bust expressions, registered to a shared native pixel palette",
+      "method": "Four separate bust expressions, registered to a shared native pixel palette",
       "sourceModel": "library/ruin-archaeologist-portrait/source/model.json",
       "codeLicense": "MIT",
       "rightsHolder": "PixelFoundry contributors",
@@ -31919,7 +31919,7 @@
         "angry": "library/rural-postwoman-portrait/angry.png",
         "sorrowful": "library/rural-postwoman-portrait/sorrowful.png"
       },
-      "method": "Four independently painted matching bust expressions, registered to a shared native pixel palette",
+      "method": "Four separate bust expressions, registered to a shared native pixel palette",
       "sourceModel": "library/rural-postwoman-portrait/source/model.json",
       "codeLicense": "MIT",
       "rightsHolder": "PixelFoundry contributors",
@@ -35208,7 +35208,7 @@
         "worried": "library/seed-merchant-portrait/worried.png",
         "startled": "library/seed-merchant-portrait/startled.png"
       },
-      "method": "Four independently painted matching bust expressions, registered to a shared native pixel palette",
+      "method": "Four separate bust expressions, registered to a shared native pixel palette",
       "sourceModel": "library/seed-merchant-portrait/source/model.json",
       "codeLicense": "MIT",
       "rightsHolder": "PixelFoundry contributors",
@@ -36166,7 +36166,7 @@
         "worried": "library/shore-fisher-portrait/worried.png",
         "startled": "library/shore-fisher-portrait/startled.png"
       },
-      "method": "Four independently painted matching bust expressions, registered to a shared native pixel palette",
+      "method": "Four separate bust expressions, registered to a shared native pixel palette",
       "sourceModel": "library/shore-fisher-portrait/source/model.json",
       "codeLicense": "MIT",
       "rightsHolder": "PixelFoundry contributors",
@@ -37514,7 +37514,7 @@
         16,
         6
       ],
-      "method": "Native painted poses with individually registered anatomical landmarks and timed follow-through",
+      "method": "Native-grid poses with individually registered anatomical landmarks and timed follow-through",
       "sourceModel": "library/spring-wisp/source/model.json",
       "motionProfile": {
         "facing": "e",
@@ -40669,7 +40669,7 @@
         "worried": "library/travelling-lutenist-portrait/worried.png",
         "startled": "library/travelling-lutenist-portrait/startled.png"
       },
-      "method": "Four independently painted matching bust expressions, registered to a shared native pixel palette",
+      "method": "Four separate bust expressions, registered to a shared native pixel palette",
       "sourceModel": "library/travelling-lutenist-portrait/source/model.json",
       "codeLicense": "MIT",
       "rightsHolder": "PixelFoundry contributors",
@@ -42427,7 +42427,7 @@
         "determined": "library/village-doctor-portrait/determined.png",
         "embarrassed": "library/village-doctor-portrait/embarrassed.png"
       },
-      "method": "Four independently painted matching bust expressions, registered to a shared native pixel palette",
+      "method": "Four separate bust expressions, registered to a shared native pixel palette",
       "sourceModel": "library/village-doctor-portrait/source/model.json",
       "codeLicense": "MIT",
       "rightsHolder": "PixelFoundry contributors",
@@ -43360,7 +43360,7 @@
         "worried": "library/watch-captain-portrait/worried.png",
         "startled": "library/watch-captain-portrait/startled.png"
       },
-      "method": "Four independently painted matching bust expressions, registered to a shared native pixel palette",
+      "method": "Four separate bust expressions, registered to a shared native pixel palette",
       "sourceModel": "library/watch-captain-portrait/source/model.json",
       "codeLicense": "MIT",
       "rightsHolder": "PixelFoundry contributors",
@@ -46685,7 +46685,7 @@
         "worried": "library/young-diver-portrait/worried.png",
         "startled": "library/young-diver-portrait/startled.png"
       },
-      "method": "Four independently painted matching bust expressions, registered to a shared native pixel palette",
+      "method": "Four separate bust expressions, registered to a shared native pixel palette",
       "sourceModel": "library/young-diver-portrait/source/model.json",
       "codeLicense": "MIT",
       "rightsHolder": "PixelFoundry contributors",

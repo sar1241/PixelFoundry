@@ -33,7 +33,7 @@
     "angry": "library/lightkeeper-portrait/angry.png",
     "sorrowful": "library/lightkeeper-portrait/sorrowful.png"
   },
-  "method": "Four independently painted matching bust expressions, registered to a shared native pixel palette",
+  "method": "Four separate bust expressions, registered to a shared native pixel palette",
   "sourceModel": "library/lightkeeper-portrait/source/model.json",
   "codeLicense": "MIT",
   "rightsHolder": "PixelFoundry contributors",
